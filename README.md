@@ -6,7 +6,7 @@
 
 Cairo-based videographer and reel creator capturing the energy behind live events, performances and brand campaigns.
 
-[**View portfolio ↗**](https://tariksherbiny.github.io/) &nbsp;·&nbsp; [Instagram](https://www.instagram.com/tareqsherbiny/) &nbsp;·&nbsp; [Download CV](https://tariksherbiny.github.io/Tarek-Sherbiny-CV.pdf)
+[**View portfolio ↗**](https://tariksherbiny.github.io/) &nbsp;·&nbsp; [Instagram](https://www.instagram.com/tareqsherbiny/) &nbsp;·&nbsp; [Behance](https://www.behance.net/tareksherbiny) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/tarek-sherbiny-373b93283/) &nbsp;·&nbsp; [Download CV](https://tariksherbiny.github.io/Tarek-Sherbiny-CV.pdf)
 
 </div>
 
